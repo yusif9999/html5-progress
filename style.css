@@ -1,0 +1,261 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f2f4f8;
+}
+
+header{
+    background-color: #1e3a5f;
+    padding: 15px 0;
+    .headerContainer{
+        max-width: 1000px;
+        /* background-color: orange; */
+        margin: 0 auto;
+        .logo{
+            float: left;
+            a{
+                display: block;
+                color: #fff;
+                font-size: 24px;
+                font-weight: bold;
+                padding-top: 3px;
+                i{
+                    color: orangered;
+                    margin-right: 3px;
+                }
+            }
+        }
+        nav{
+            float: right;
+            ul{
+                li{
+                    display: inline-block;
+                    a{
+                        display: inline-block;
+                        padding: 8px 12px;
+                        letter-spacing: 1px;
+                        color: #fff;
+                        transition: background-color .5s;
+                        border-radius: 5px;
+                        font-size: 15px;
+                        &:hover{
+                            background-color: orangered;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+main{
+    max-width: 1000px;
+    margin: 0 auto;
+    .siparisBilgi{
+        background-color: #fff;
+        padding: 20px;
+        border-top: 4px solid orangered;
+        border-radius: 8px;
+        box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+        margin-bottom: 36px;
+        .bilgiTextKapsayici{
+            margin-bottom: 20px;
+            p{
+                font-size: 24px;
+                font-weight: bold;
+                color: #444;
+                span{
+                    color: orangered;
+                    margin-right: 10px;
+                }
+                [type="button"]{
+                    padding: 8px 12px;
+                    border: 1px solid #1e3a5f;
+                    border-radius: 5px;
+                    background-color: transparent;
+                    cursor: pointer;
+                    transition: background-color .4s, color .4s;
+                    &:hover{
+                        background-color: #1e3a5f;
+                        color: #fff;
+                    }
+                }
+            }
+        }
+        progress{
+            width: 100%;
+            margin-bottom: 15px;
+        }
+        progress + p{
+            color: #27ae60;
+            font-weight: bold;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+        .teslimatTarihi{
+            font-size: 15px;
+            color: #636e72;
+            span{
+                font-weight: bold;
+                color: #444;
+            }
+        }
+    }
+    .govde{
+        counter-reset: adimSiraNo;
+        .kargoHareketleri{
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            width: 65%;
+            float: left;
+            h2{
+                font-size: 20px;
+                color: #444;
+                margin-bottom: 20px;
+                i{
+                    color: orangered;
+                }
+            }
+            ul{
+                li{
+                    background-color: #f6f6f6;
+                    padding: 15px;
+                    margin-bottom: 15px;
+                    border-left: 5px solid #ddd;
+                    &::before{
+                        counter-increment: adimSiraNo;
+                        content: 'step ' counter(adimSiraNo);
+                        font-size: 14px;
+                        color: orangered;
+                        font-weight: bold;
+                        font-variant: small-caps;
+                    }
+                    p{
+                        padding: 7px 0;
+                        font-weight: 700;
+                        opacity: 0.7;
+                    }
+                    span{
+                        font-size: 14px;
+                        opacity: 0.6;
+                        letter-spacing: 0.5px;
+                        time{
+                            &::before{
+                                content: ' • ';
+                            }
+                        }
+                    }
+                    &:nth-child(3){
+                        background-color: #fff6ee;
+                        border-left-color: rgba(255, 69, 0, 0.7);
+                    }
+                    &:last-child{
+                        opacity: 0.5;
+                        cursor: wait;
+                        span{
+                            time{
+                                font-style: italic;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+        aside{
+            background-color: #fff;
+            padding: 25px;
+            border-radius: 8px;
+            width: 32%;
+            float: right;
+            h2{
+                font-size: 20px;
+                color: #444;
+                margin-bottom: 20px;
+                i{
+                    color: orangered;
+                }
+            }
+            table{
+                border-collapse: collapse;
+                width: 100%;
+                tbody{
+                    tr{
+                        border-bottom: 1px solid #ddd;
+                        td{
+                            padding: 12px 8px;
+                            font-size: 14px;
+                            &:first-child{
+                                font-weight: bold;
+                            }
+                        }
+                        &:nth-child(even){
+                            td{
+                                background-color: #f2f4f8;
+                            }
+                        }
+                    }
+                }
+            }
+            .memnuniyet{
+                padding-top: 20px;
+                p{
+                    font-size: 15px;
+                    padding-bottom: 5px;
+                }
+                meter{
+                    width: 100%;
+                    
+                }
+            }
+        }
+    }
+}
+
+footer{
+    padding: 20px 0;
+    background-color: #1e3a5f;
+    color: #dfe6e9;
+    text-align: center;
+    p{
+        margin-bottom: 10px;
+        &:first-child{
+            font-size: 14px;
+            letter-spacing: 1px;
+            span{
+                display: inline-block;
+                margin: 10px;
+                i{
+                    color: orangered;
+                }
+            }
+        }
+        &:last-child{
+            font-size: 13px;
+            letter-spacing: 1px;
+            opacity: 0.7;
+        }
+    }
+}
+
+@media(max-width: 768px){
+    main{
+        .govde{
+            .kargoHareketleri{
+                width: 100%;
+                margin-bottom: 36px;
+            }
+            aside{
+                width: 100%;
+                margin-bottom: 36px;
+            }
+        }
+    }
+}
